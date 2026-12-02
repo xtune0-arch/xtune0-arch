@@ -12,7 +12,7 @@ This profile showcases independent product work where I use AI-assisted developm
 
 ### 🗺️ Planweave — Strategic Planning & Decision Support
 
-<img width="450" alt="Planweave roadmap planning matrix on desktop and mobile" src="https://planweave.pages.dev/social-preview.png" />
+<img width="450" alt="Planweave roadmap with independent semantic zoom and Decision Helper cost impact" src="https://planweave.pages.dev/social-preview-v041.png" />
 
 **[Explore Planweave](https://planweave.pages.dev/)** · Public Preview v0.4.1 · Private source repository
 
